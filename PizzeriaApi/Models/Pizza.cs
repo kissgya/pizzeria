@@ -1,5 +1,6 @@
 ﻿using System;
 using System.Collections.Generic;
+using System.Text.Json.Serialization;
 
 namespace PizzeriaApi.Models;
 
@@ -19,5 +20,6 @@ public partial class Pizza
 
     public Guid CategoryId { get; set; }
 
+    [JsonIgnore]
     public virtual Category Category { get; set; } = null!;
 }
